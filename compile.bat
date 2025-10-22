@@ -1,0 +1,1 @@
+g++ Cell.cpp Enemy.cpp EnemyBuilding.cpp Entity.cpp Field.cpp main.cpp Player.cpp -o game.exe
